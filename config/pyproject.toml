@@ -5,28 +5,95 @@ description = "A flexible agent application framework for building various AI as
 readme = "../docs/README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "pydantic-ai>=0.0.42",
-    "pydantic>=2.0",
+    # Core Framework
+    "pydantic-ai>=1.0.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+
+    # MCP Protocol
     "mcp>=1.0.0",
+    "sse-starlette>=3.0.0",
+
+    # Web Framework
     "fastapi>=0.115.0",
     "uvicorn>=0.32.0",
+    "starlette>=0.52.0",
+    "python-multipart>=0.0.22",
+
+    # CLI
     "typer>=0.12.0",
+    "rich>=14.0.0",
+    "prompt-toolkit>=3.0.0",
+    "shellingham>=1.5.0",
+
+    # HTTP Client
     "aiohttp>=3.10.0",
+    "httpx>=0.27.0",
+    "httpx-sse>=0.4.0",
+
+    # Document Processing
     "markdown>=3.6",
     "pyyaml>=6.0",
+
+    # Logging & Observability
     "structlog>=24.0.0",
+
+    # Type Support
+    "typing-extensions>=4.10.0",
+    "typing-inspection>=0.4.0",
 ]
 
 [project.optional-dependencies]
+# LLM Providers
+llm = [
+    "anthropic>=0.80.0",
+    "openai>=2.0.0",
+    "mistralai>=2.0.0",
+    "google-genai>=1.0.0",
+    "groq>=1.0.0",
+    "cohere>=5.0.0",
+    "xai-sdk>=1.0.0",
+]
+
+# Token Management
+token = [
+    "tiktoken>=0.12.0",
+    "tokenizers>=0.20.0",
+]
+
+# Observability
+observability = [
+    "logfire>=4.0.0",
+    "opentelemetry-api>=1.39.0",
+    "opentelemetry-sdk>=1.39.0",
+    "opentelemetry-instrumentation-httpx>=0.60b0",
+]
+
+# Development Tools
 dev = [
-    "pytest>=8.0",
-    "pytest-asyncio>=0.23.0",
+    "pytest>=8.0.0",
+    "pytest-asyncio>=1.0.0",
     "ruff>=0.7.0",
     "mypy>=1.0.0",
 ]
+
+# Channel Integrations
 channel = [
     "slack-bolt>=3.0.0",
     "discord.py>=2.0.0",
+]
+
+# LSP Support (for MCP Server)
+lsp = [
+    # Language servers installed separately:
+    # - clangd (C/C++): https://clangd.llvm.org
+    # - pyright (Python): pip install pyright
+    # - pylsp (Python): pip install python-lsp-server
+]
+
+# Complete installation
+all = [
+    "auto-agent[llm,token,observability,dev,channel]",
 ]
 
 [project.scripts]

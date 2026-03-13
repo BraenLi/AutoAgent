@@ -1,0 +1,19 @@
+# MCP Server - Requirements
+# Minimal requirements for running the MCP Server
+
+# MCP Protocol
+mcp>=1.0.0
+fastapi>=0.115.0
+uvicorn>=0.32.0
+sse-starlette>=3.0.0
+
+# Core
+pydantic>=2.0.0
+pyyaml>=6.0
+structlog>=24.0.0
+
+# LSP Support (Optional)
+# Install language servers separately:
+# - clangd (C/C++): https://clangd.llvm.org
+# - pyright (Python): pip install pyright
+# - pylsp (Python): pip install python-lsp-server
