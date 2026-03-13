@@ -1,0 +1,8 @@
+---
+# clangd configuration
+# See: https://clangd.llvm.org/config
+CompileFlags:
+  Add: ["-std=c++17"]
+Diagnostics:
+  ClangTidy:
+    Enable: true

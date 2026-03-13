@@ -1,0 +1,9 @@
+---
+# clangd configuration
+CompileFlags:
+  Add: ["-std=c++17"]
+Diagnostics:
+  ClangTidy:
+    Enable: true
+Completion:
+  AllScopes: true

@@ -1,0 +1,17 @@
+[
+  {
+    "directory": "/Users/lgen/Users/lgen/AutoAgent/examples/test-cpp",
+    "command": "clang++ -std=c++17 -I. -c main.cpp -o main.o",
+    "file": "main.cpp"
+  },
+  {
+    "directory": "/Users/lgen/Users/lgen/AutoAgent/examples/test-cpp",
+    "command": "clang++ -std=c++17 -I. -c math_utils.cpp -o math_utils.o",
+    "file": "math_utils.cpp"
+  },
+  {
+    "directory": "/Users/lgen/Users/lgen/AutoAgent/examples/test-c",
+    "command": "clang -std=c99 -c main.c -o main.o",
+    "file": "main.c"
+  }
+]
