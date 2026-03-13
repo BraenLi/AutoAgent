@@ -63,10 +63,11 @@ examples/
 .venv/bin/python -c "
 from mcp_client.client import MCPClient
 import asyncio
+import sys
 
 async def test():
     client = MCPClient()
-    client.register_server('test', 'python', ['-m', 'src.mcp_server.server', 'stdio'])
+    client.add_server('test', sys.executable, ['-m', 'src.mcp_server.server', 'stdio'])
     async with client.connect('test') as session:
         result = await client.call_tool('test', 'analyze_dependencies', path='examples/test-python')
         print(result[0].text)
@@ -75,14 +76,32 @@ asyncio.run(test())
 "
 ```
 
-### 2. 测试 LSP 工具
+### 2. 使用配置文件
+
+```python
+from mcp_client.client import MCPClient
+
+# 创建默认配置（包含本地服务器）
+client = MCPClient()
+config = client.create_default_config(include_local_server=True)
+config.save('mcp_config.json')
+
+# 从配置文件加载
+client = MCPClient.from_config('mcp_config.json')
+
+# 使用工厂函数
+from mcp_client.client import create_client
+client = create_client(config_file='mcp_config.json')
+```
+
+### 3. 测试 LSP 工具
 
 ```bash
 # 运行测试脚本
 .venv/bin/python examples/test_lsp_tools.py
 ```
 
-### 3. 手动测试 LSP 功能
+### 4. 手动测试 LSP 功能
 
 ```bash
 # 启动 MCP Server

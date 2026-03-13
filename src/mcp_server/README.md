@@ -46,11 +46,13 @@ src/mcp_server/
 
 ```python
 from mcp_client.client import MCPClient
+import sys
 
+# 方式 1: 手动添加服务器
 client = MCPClient()
-client.register_server(
+client.add_server(
     name="ai-coding-toolkit",
-    command=".venv/bin/python",
+    command=sys.executable,
     args=["-m", "src.mcp_server.server", "stdio"],
 )
 
@@ -64,6 +66,54 @@ async with client.connect("ai-coding-toolkit") as session:
         "read_file",
         filepath="src/main.py",
     )
+```
+
+### 使用配置文件
+
+```python
+from mcp_client.client import MCPClient
+
+# 方式 2: 从配置文件加载
+client = MCPClient.from_config("mcp_config.json")
+
+# 方式 3: 从字典加载
+client = MCPClient.from_dict({
+    "servers": {
+        "local": {
+            "command": "python",
+            "args": ["-m", "src.mcp_server.server", "stdio"],
+        }
+    },
+    "default_server": "local"
+})
+
+# 方式 4: 自动创建默认配置
+client = MCPClient()
+config = client.create_default_config(include_local_server=True)
+config.save("mcp_config.json")
+
+# 使用工厂函数
+from mcp_client.client import create_client
+client = create_client(config_file="mcp_config.json")
+```
+
+### 配置文件示例
+
+```json
+{
+  "servers": {
+    "local": {
+      "command": "python",
+      "args": ["-m", "src.mcp_server.server", "stdio"],
+      "description": "Local AI Coding Toolkit MCP Server",
+      "auto_start": true,
+      "timeout": 30
+    }
+  },
+  "default_server": "local",
+  "project_root": "/path/to/project",
+  "log_level": "INFO"
+}
 ```
 
 ## 工具列表 (22 个工具)

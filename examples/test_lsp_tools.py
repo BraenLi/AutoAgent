@@ -25,7 +25,7 @@ async def test_cpp_lsp():
     print("=" * 60)
 
     client = MCPClient()
-    client.register_server(
+    client.add_server(
         name="cpp-lsp-test",
         command=sys.executable,
         args=["-m", "src.mcp_server.server", "stdio"],
@@ -84,7 +84,7 @@ async def test_python_lsp():
     print("=" * 60)
 
     client = MCPClient()
-    client.register_server(
+    client.add_server(
         name="python-lsp-test",
         command=sys.executable,
         args=["-m", "src.mcp_server.server", "stdio"],
@@ -143,7 +143,7 @@ async def test_project_analysis():
     print("=" * 60)
 
     client = MCPClient()
-    client.register_server(
+    client.add_server(
         name="analysis-test",
         command=sys.executable,
         args=["-m", "src.mcp_server.server", "stdio"],

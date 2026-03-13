@@ -425,6 +425,15 @@ class ProjectAnalysisModule(ToolModule):
                 return None
 
             rel_path = current_path.relative_to(project_root)
+
+            # Handle files
+            if current_path.is_file():
+                return {
+                    "name": current_path.name,
+                    "type": "file",
+                    "path": str(rel_path),
+                }
+
             node: dict[str, Any] = {
                 "name": current_path.name or str(project_root),
                 "type": "directory",
@@ -435,9 +444,19 @@ class ProjectAnalysisModule(ToolModule):
                 children = []
                 for item in sorted(current_path.iterdir(), key=lambda x: (not x.is_dir(), x.name)):
                     if should_include(item.name, item.is_dir()):
-                        child = build_tree(item, depth + 1)
-                        if child:
-                            children.append(child)
+                        if item.is_file():
+                            # Add file directly
+                            child_rel = item.relative_to(project_root)
+                            children.append({
+                                "name": item.name,
+                                "type": "file",
+                                "path": str(child_rel),
+                            })
+                        elif item.is_dir():
+                            # Recurse into directory
+                            child = build_tree(item, depth + 1)
+                            if child:
+                                children.append(child)
 
                 if not children and current_path != project_root:
                     # Leaf directory with no matching contents

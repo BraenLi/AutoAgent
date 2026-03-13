@@ -267,13 +267,14 @@ class MCPClient:
         Returns:
             MCPClientConfig instance
         """
+        import sys
         config = MCPClientConfig()
 
         if include_local_server:
             # Add local MCP server (our built-in server)
             config.servers["local"] = MCPServerConfig(
                 name="local",
-                command="python",
+                command=sys.executable,
                 args=["-m", "src.mcp_server.server", "stdio"],
                 description="Local AI Coding Toolkit MCP Server",
                 auto_start=True,
@@ -347,6 +348,7 @@ class MCPClient:
         )
         logger.info(f"Registered server '{name}': {command} {' '.join(args or [])}")
 
+
     def add_local_server(
         self,
         name: str = "local",
@@ -364,13 +366,14 @@ class MCPClient:
             env: Environment variables
             cwd: Working directory
         """
+        import sys
         server_args = ["-m", module, "stdio"]
         if args:
             server_args.extend(args)
 
         self.add_server(
             name=name,
-            command="python",
+            command=sys.executable,
             args=server_args,
             env=env,
             description=f"Local MCP Server ({module})",
