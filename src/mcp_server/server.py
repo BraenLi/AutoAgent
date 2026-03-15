@@ -73,6 +73,9 @@ class McpServer:
         Returns:
             True if loaded successfully, False if disabled
         """
+        # Set config reference on the module
+        module.set_config(self.config)
+
         # Check if module is enabled
         if not module.is_enabled(self.config):
             logger.info(f"Module '{module.category}' is disabled")
@@ -282,6 +285,13 @@ async def main() -> None:
         help="Project root directory",
     )
     parser.add_argument(
+        "--tool-option",
+        action="append",
+        dest="tool_options",
+        metavar="MODULE.KEY=VALUE",
+        help="Set tool module option (can be used multiple times)",
+    )
+    parser.add_argument(
         "--list-tools",
         action="store_true",
         help="List available tools and exit",
@@ -292,6 +302,17 @@ async def main() -> None:
     config = McpServerConfig()
     if args.project_root:
         config.project_root = args.project_root
+
+    # Parse tool options
+    if args.tool_options:
+        for opt in args.tool_options:
+            if "=" in opt:
+                path, value = opt.split("=", 1)
+                if "." in path:
+                    module, key = path.split(".", 1)
+                    config.tool_options.setdefault(module, {})[key] = value
+                else:
+                    logger.warning(f"Invalid tool option format: {opt}. Expected MODULE.KEY=VALUE")
 
     server = create_server(config)
 

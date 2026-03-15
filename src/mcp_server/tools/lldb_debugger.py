@@ -403,6 +403,17 @@ class LLDBDebuggerModule(ToolModule):
 
     def _check_lldb(self) -> None:
         """Check if LLDB is available."""
+        # First check if a custom LLDB path is configured
+        configured_lldb_path = self.get_option("lldb_path")
+        if configured_lldb_path:
+            if os.path.exists(configured_lldb_path):
+                LLDBDebuggerModule._lldb_available = True
+                LLDBDebuggerModule._lldb_path = configured_lldb_path
+                logger.info(f"Using configured LLDB path: {configured_lldb_path}")
+                return
+            else:
+                logger.warning(f"Configured LLDB path does not exist: {configured_lldb_path}")
+
         lldb_path = shutil.which("lldb")
         if lldb_path:
             LLDBDebuggerModule._lldb_available = True

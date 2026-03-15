@@ -1,7 +1,7 @@
 """MCP Server configuration."""
 
 from dataclasses import dataclass, field
-from typing import Literal
+from typing import Any, Literal
 
 
 @dataclass
@@ -18,6 +18,7 @@ class McpServerConfig:
         enabled_modules: List of enabled tool modules
         max_file_size: Maximum file size in bytes for read operations
         allowed_extensions: Allowed file extensions for operations
+        tool_options: Per-module tool configuration options
     """
 
     name: str = "AI Coding Toolkit"
@@ -37,6 +38,20 @@ class McpServerConfig:
         ".rs", ".go", ".java", ".cpp", ".c", ".h",
         ".rb", ".php", ".sql",
     ])
+    tool_options: dict[str, dict[str, Any]] = field(default_factory=dict)
+
+    def get_tool_option(self, module: str, key: str, default: Any = None) -> Any:
+        """Get a configuration option for a specific tool module.
+
+        Args:
+            module: Module category name (e.g., 'debugger', 'lsp', 'shell')
+            key: Option key within the module
+            default: Default value if option not found
+
+        Returns:
+            The option value or default if not found
+        """
+        return self.tool_options.get(module, {}).get(key, default)
 
     def get_project_root(self) -> str:
         """Get the project root directory."""

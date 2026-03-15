@@ -1087,22 +1087,29 @@ class LSPError(Exception):
 _lsp_client: LSPClient | None = None
 
 
-def get_lsp_client() -> LSPClient:
+def get_lsp_client(clangd_path: str | None = None, pyright_path: str | None = None) -> LSPClient:
     """Get or create the global LSP client.
 
     Registers:
     - clangd for C/C++/Objective-C
     - pylsp for Python (if available)
     - pyright for Python (if available, preferred)
+
+    Args:
+        clangd_path: Custom path to clangd executable
+        pyright_path: Custom path to pyright-langserver executable
     """
     global _lsp_client
     if _lsp_client is None:
         _lsp_client = LSPClient()
 
+        # Determine clangd path
+        clangd_command = clangd_path if clangd_path else "clangd"
+
         # Register clangd for C/C++/Objective-C
         clangd_config = LSPServerConfig(
             name="clangd",
-            command="clangd",
+            command=clangd_command,
             args=[
                 "--background-index",
                 "--clang-tidy",
@@ -1114,10 +1121,13 @@ def get_lsp_client() -> LSPClient:
         )
         _lsp_client.register_server(clangd_config)
 
+        # Determine pyright path
+        pyright_command = pyright_path if pyright_path else "pyright-langserver"
+
         # Register pyright for Python (preferred)
         pyright_config = LSPServerConfig(
             name="pyright",
-            command="pyright-langserver",
+            command=pyright_command,
             args=["--stdio"],
             file_extensions=[".py", ".pyi"],
         )

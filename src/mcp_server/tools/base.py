@@ -49,6 +49,32 @@ class ToolModule(ABC):
     Modules are automatically discovered and loaded by the server.
     """
 
+    _config: Any | None = None
+
+    def set_config(self, config: Any) -> None:
+        """Set the server configuration for this module.
+
+        Args:
+            config: McpServerConfig instance
+        """
+        self._config = config
+
+    def get_option(self, key: str, default: Any = None) -> Any:
+        """Get a configuration option for this module.
+
+        Args:
+            key: Option key within the module
+            default: Default value if option not found
+
+        Returns:
+            The option value or default if not found
+        """
+        if self._config is None:
+            return default
+        if hasattr(self._config, 'get_tool_option'):
+            return self._config.get_tool_option(self.category, key, default)
+        return default
+
     @property
     @abstractmethod
     def category(self) -> str:
@@ -73,6 +99,9 @@ class ToolModule(ABC):
         Returns:
             True if enabled, False otherwise
         """
+        # Store config reference for later use
+        self._config = config
+
         if not hasattr(config, "enabled_modules"):
             return True
         return self.category in config.enabled_modules

@@ -38,14 +38,14 @@ class ShellModule(ToolModule):
         self,
         command: str,
         cwd: str | None = None,
-        timeout: int = 60,
+        timeout: int | None = None,
     ) -> dict[str, Any]:
         """Run a shell command.
 
         Args:
             command: Shell command to execute
             cwd: Working directory (default: project root)
-            timeout: Timeout in seconds
+            timeout: Timeout in seconds (default: 60, or from config)
 
         Returns:
             Dictionary with command result including stdout, stderr, and return code
@@ -80,6 +80,10 @@ class ShellModule(ToolModule):
             bash("ps aux | grep python")
             bash("kill <pid>")
         """
+        # Get default timeout from configuration
+        if timeout is None:
+            timeout = int(self.get_option("default_timeout", "60"))
+
         # Determine working directory
         project_root = os.environ.get("MCP_PROJECT_ROOT", os.getcwd())
         if cwd:
