@@ -3,15 +3,19 @@
 from .base import ToolDefinition, ToolModule, ToolError, json_schema, create_tool
 from .code_ops import CodeOpsModule
 from .project_analysis import ProjectAnalysisModule
-from .workflow import WorkflowModule
 from .lsp_tools import LSPToolsModule
+from .shell import ShellModule
+from .debugger import DebuggerModule
+from .lldb_debugger import LLDBDebuggerModule
 
 # Registry of available tool modules
 TOOL_MODULES: dict[str, type[ToolModule]] = {
     "code_ops": CodeOpsModule,
     "project_analysis": ProjectAnalysisModule,
-    "workflow": WorkflowModule,
     "lsp": LSPToolsModule,
+    "shell": ShellModule,
+    "debugger": DebuggerModule,  # GDB debugger (Linux/macOS with GDB)
+    "lldb_debugger": LLDBDebuggerModule,  # LLDB debugger (macOS native)
 }
 
 
@@ -55,8 +59,9 @@ __all__ = [
     "create_tool",
     "CodeOpsModule",
     "ProjectAnalysisModule",
-    "WorkflowModule",
     "LSPToolsModule",
+    "ShellModule",
+    "DebuggerModule",
     "TOOL_MODULES",
     "get_available_modules",
     "load_module",

@@ -26,7 +26,7 @@ class McpServerConfig:
     host: str = "0.0.0.0"
     port: int = 8080
     project_root: str | None = None
-    enabled_modules: list[str] = field(default_factory=lambda: ["code_ops", "project_analysis", "workflow", "lsp"])
+    enabled_modules: list[str] = field(default_factory=lambda: ["code_ops", "project_analysis", "lsp", "shell", "debugger", "lldb_debugger"])
     max_file_size: int = 10 * 1024 * 1024  # 10MB
     allowed_extensions: list[str] = field(default_factory=lambda: [
         ".py", ".js", ".ts", ".jsx", ".tsx",

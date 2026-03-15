@@ -1,7 +1,8 @@
-"""Project analysis tools for understanding codebase structure and quality."""
+"""Project analysis tools for understanding codebase structure."""
 
 import os
 import ast
+import re
 import json
 from pathlib import Path
 from typing import Any
@@ -560,11 +561,10 @@ class ProjectAnalysisModule(ToolModule):
         cmake_file = project_root / "CMakeLists.txt"
         if cmake_file.exists():
             cmake_content = cmake_file.read_text()
-            import re
 
             # Find add_executable calls
             exe_pattern = r'add_executable\s*\(\s*(\w+)'
-            for match in re.finditer(exe_pattern, cmake_content, re.IGNORECASE):
+            for match in re.finditer(exe_pattern, cmake_content, flags=re.IGNORECASE):
                 exe_name = match.group(1)
                 entry_points.append({
                     "type": "cmake_executable",

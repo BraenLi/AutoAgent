@@ -1,17 +1,20 @@
-"""Code operations tools for file manipulation and code search."""
+"""Code operations tools for file manipulation."""
 
 import os
-import re
-import asyncio
 from pathlib import Path
 from typing import Any
-import fnmatch
 
 from .base import ToolModule, ToolDefinition, ToolError, json_schema, create_tool
 
 
 class CodeOpsModule(ToolModule):
-    """Code operations module providing file and code manipulation tools."""
+    """Code operations module providing file manipulation tools.
+
+    Core file operations:
+    - read_file: Read file content with line numbers
+    - write_file: Write content to file
+    - edit_file: Edit file by text replacement or line modification
+    """
 
     @property
     def category(self) -> str:
@@ -26,6 +29,7 @@ class CodeOpsModule(ToolModule):
                 input_schema=json_schema(
                     filepath={"type": "string", "description": "Path to the file to read", "required": True},
                     max_lines={"type": "integer", "description": "Maximum lines to read (default: 1000)"},
+                    offset={"type": "integer", "description": "Starting line offset (default: 0)"},
                 ),
                 handler=self.read_file,
             ),
@@ -50,27 +54,6 @@ class CodeOpsModule(ToolModule):
                     content={"type": "string", "description": "New content for specified lines"},
                 ),
                 handler=self.edit_file,
-            ),
-            create_tool(
-                name="search_code",
-                description="Search for code patterns in the project using regex.",
-                input_schema=json_schema(
-                    pattern={"type": "string", "description": "Regex pattern to search for", "required": True},
-                    path={"type": "string", "description": "Directory to search in (default: project root)"},
-                    include={"type": "string", "description": "Glob pattern for files to include (e.g., '*.py')"},
-                    exclude={"type": "string", "description": "Glob pattern for files to exclude"},
-                ),
-                handler=self.search_code,
-            ),
-            create_tool(
-                name="list_files",
-                description="List files and directories in a given path.",
-                input_schema=json_schema(
-                    path={"type": "string", "description": "Directory path to list", "required": True},
-                    recursive={"type": "boolean", "description": "List recursively (default: false)"},
-                    max_depth={"type": "integer", "description": "Maximum depth for recursive listing"},
-                ),
-                handler=self.list_files,
             ),
         ]
 
@@ -100,12 +83,13 @@ class CodeOpsModule(ToolModule):
 
         return path
 
-    async def read_file(self, filepath: str, max_lines: int = 1000) -> dict[str, Any]:
+    async def read_file(self, filepath: str, max_lines: int = 1000, offset: int = 0) -> dict[str, Any]:
         """Read file contents with line numbers.
 
         Args:
             filepath: Path to file
             max_lines: Maximum lines to read
+            offset: Starting line offset
 
         Returns:
             Dictionary with content and metadata
@@ -131,19 +115,25 @@ class CodeOpsModule(ToolModule):
             content = path.read_text(encoding="utf-8")
             lines = content.splitlines()
 
+            # Apply offset and limit
+            total_lines = len(lines)
+            if offset > 0:
+                lines = lines[offset:]
             if len(lines) > max_lines:
                 lines = lines[:max_lines]
                 truncated = True
             else:
                 truncated = False
 
-            # Add line numbers
-            numbered_content = "\n".join(f"{i+1:5d} | {line}" for i, line in enumerate(lines))
+            # Add line numbers (accounting for offset)
+            numbered_content = "\n".join(f"{i+offset+1:5d} | {line}" for i, line in enumerate(lines))
 
             return {
                 "filepath": str(path),
                 "content": numbered_content,
-                "total_lines": len(content.splitlines()),
+                "total_lines": total_lines,
+                "offset": offset,
+                "returned_lines": len(lines),
                 "truncated": truncated,
                 "file_size": file_size,
             }
@@ -249,161 +239,3 @@ class CodeOpsModule(ToolModule):
             }
         except (IOError, OSError) as e:
             raise ToolError(f"Failed to write edited file: {e}")
-
-    async def search_code(
-        self,
-        pattern: str,
-        path: str | None = None,
-        include: str | None = None,
-        exclude: str | None = None,
-    ) -> dict[str, Any]:
-        """Search for code patterns.
-
-        Args:
-            pattern: Regex pattern
-            path: Directory to search
-            include: Glob pattern for files to include
-            exclude: Glob pattern for files to exclude
-
-        Returns:
-            Dictionary with search results
-        """
-        search_path = Path(path) if path else Path.cwd()
-
-        # Validate path
-        try:
-            search_path = search_path.resolve()
-            project_root = Path(os.environ.get("MCP_PROJECT_ROOT", os.getcwd())).resolve()
-            if not str(search_path).startswith(str(project_root)):
-                raise ToolError(f"Search path outside project: {path}")
-        except (ValueError, OSError) as e:
-            raise ToolError(f"Invalid search path: {e}")
-
-        try:
-            regex = re.compile(pattern, re.MULTILINE)
-        except re.error as e:
-            raise ToolError(f"Invalid regex pattern: {e}")
-
-        results: list[dict[str, Any]] = []
-
-        for root, dirs, files in os.walk(search_path):
-            # Filter directories
-            if exclude:
-                dirs[:] = [d for d in dirs if not fnmatch.fnmatch(d, exclude)]
-
-            for filename in files:
-                # Filter files
-                if include and not fnmatch.fnmatch(filename, include):
-                    continue
-                if exclude and fnmatch.fnmatch(filename, exclude):
-                    continue
-
-                filepath = Path(root) / filename
-                try:
-                    content = filepath.read_text(encoding="utf-8")
-                    matches = []
-
-                    for i, line in enumerate(content.splitlines(), 1):
-                        if regex.search(line):
-                            matches.append({
-                                "line": i,
-                                "content": line.strip()[:200],  # Truncate long lines
-                            })
-
-                    if matches:
-                        results.append({
-                            "file": str(filepath.relative_to(search_path)),
-                            "matches": matches,
-                            "match_count": len(matches),
-                        })
-
-                except (UnicodeDecodeError, IOError):
-                    # Skip binary or unreadable files
-                    continue
-
-        return {
-            "pattern": pattern,
-            "search_path": str(search_path),
-            "total_matches": sum(r["match_count"] for r in results),
-            "files_with_matches": len(results),
-            "results": results,
-        }
-
-    async def list_files(
-        self,
-        path: str,
-        recursive: bool = False,
-        max_depth: int | None = None,
-    ) -> dict[str, Any]:
-        """List files and directories.
-
-        Args:
-            path: Directory path
-            recursive: Whether to list recursively
-            max_depth: Maximum depth for recursive listing
-
-        Returns:
-            Dictionary with directory listing
-        """
-        target_path = Path(path)
-
-        # Validate path
-        try:
-            target_path = target_path.resolve()
-            project_root = Path(os.environ.get("MCP_PROJECT_ROOT", os.getcwd())).resolve()
-            if not str(target_path).startswith(str(project_root)):
-                raise ToolError(f"Path outside project: {path}")
-        except (ValueError, OSError) as e:
-            raise ToolError(f"Invalid path: {e}")
-
-        if not target_path.exists():
-            raise ToolError(f"Path not found: {path}")
-
-        if not target_path.is_dir():
-            raise ToolError(f"Not a directory: {path}")
-
-        items: list[dict[str, Any]] = []
-
-        if recursive:
-            current_depth = 0
-            for root, dirs, files in os.walk(target_path):
-                rel_root = Path(root).relative_to(target_path)
-                current_depth = len(rel_root.parts)
-
-                if max_depth is not None and current_depth >= max_depth:
-                    dirs.clear()
-                    continue
-
-                for name in dirs:
-                    full_path = Path(root) / name
-                    items.append({
-                        "name": name,
-                        "type": "directory",
-                        "path": str(full_path.relative_to(target_path)),
-                    })
-
-                for name in files:
-                    full_path = Path(root) / name
-                    items.append({
-                        "name": name,
-                        "type": "file",
-                        "path": str(full_path.relative_to(target_path)),
-                    })
-        else:
-            for item in target_path.iterdir():
-                items.append({
-                    "name": item.name,
-                    "type": "directory" if item.is_dir() else "file",
-                    "path": item.name,
-                })
-
-        # Sort: directories first, then files
-        items.sort(key=lambda x: (x["type"] != "directory", x["name"]))
-
-        return {
-            "path": str(target_path),
-            "total_items": len(items),
-            "directories": sum(1 for i in items if i["type"] == "directory"),
-            "files": sum(1 for i in items if i["type"] == "file"),
-            "items": items,
-        }
