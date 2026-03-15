@@ -96,7 +96,17 @@ class LSPToolsModule(ToolModule):
     def _get_client(self) -> LSPClient:
         """Get or create the LSP client."""
         if self._client is None:
-            self._client = get_lsp_client()
+            # Get custom LSP server paths from configuration
+            clangd_path = self.get_option("clangd_path")
+            pyright_path = self.get_option("pyright_path")
+
+            # Log configured paths
+            if clangd_path:
+                logger.info(f"Using configured clangd path: {clangd_path}")
+            if pyright_path:
+                logger.info(f"Using configured pyright path: {pyright_path}")
+
+            self._client = get_lsp_client(clangd_path=clangd_path, pyright_path=pyright_path)
         return self._client
 
     def _get_supported_extensions(self) -> list[str]:

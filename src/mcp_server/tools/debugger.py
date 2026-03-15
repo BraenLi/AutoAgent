@@ -546,6 +546,17 @@ class DebuggerModule(ToolModule):
         """Check if GDB is installed, attempt to install if not."""
         import platform
 
+        # First check if a custom GDB path is configured
+        configured_gdb_path = self.get_option("gdb_path")
+        if configured_gdb_path:
+            if os.path.exists(configured_gdb_path):
+                DebuggerModule._gdb_available = True
+                DebuggerModule._gdb_path = configured_gdb_path
+                logger.info(f"Using configured GDB path: {configured_gdb_path}")
+                return
+            else:
+                logger.warning(f"Configured GDB path does not exist: {configured_gdb_path}")
+
         # Check if GDB is available in PATH
         gdb_path = shutil.which("gdb")
         if gdb_path:

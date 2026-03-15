@@ -34,6 +34,12 @@ uvicorn deployments.web:app --reload
 
 # MCP Server - STDIO mode
 .venv/bin/python -m src.mcp_server.server stdio
+
+# MCP Server with tool options
+.venv/bin/python -m src.mcp_server.server stdio \
+  --tool-option debugger.gdb_path=/opt/homebrew/bin/gdb-14 \
+  --tool-option lsp.clangd_path=/usr/local/bin/clangd \
+  --tool-option shell.default_timeout=120
 ```
 
 ## Project Structure
@@ -335,3 +341,106 @@ sudo pacman -S gdb
 **Check LLDB Status:**
 - Use the `lldb_status` tool to check availability
 - Returns LLDB path and version information
+
+## MCP Server Tool Options Configuration
+
+The MCP Server supports passing configuration options to tool modules at startup via `--tool-option` command line argument.
+
+### Configuration Design
+
+**Three-tier design:**
+```
+┌─────────────────────────────────────┐
+│  Startup args (CLI / Config file)   │
+│  --tool-option debugger.gdb_path=...│
+│  --tool-option lsp.clangd_path=...  │
+└─────────────────────────────────────┘
+                │
+                ▼
+┌─────────────────────────────────────┐
+│  McpServerConfig.tool_options       │
+│  {                                   │
+│    "debugger": {"gdb_path": "..."}, │
+│    "lsp": {"clangd_path": "..."}    │
+│  }                                   │
+└─────────────────────────────────────┘
+                │
+                ▼
+┌─────────────────────────────────────┐
+│  ToolModule.get_option(key, default)│
+│  ToolModule.config attribute         │
+└─────────────────────────────────────┘
+```
+
+### Supported Tool Options
+
+| Module | Option Key | Description | Default |
+|--------|------------|-------------|---------|
+| `debugger` | `gdb_path` | Custom GDB executable path | `gdb` (from PATH) |
+| `lldb_debugger` | `lldb_path` | Custom LLDB executable path | `lldb` (from PATH) |
+| `lsp` | `clangd_path` | Custom clangd executable path | `clangd` (from PATH) |
+| `lsp` | `pyright_path` | Custom pyright-langserver path | `pyright-langserver` (from PATH) |
+| `shell` | `default_timeout` | Default timeout for bash commands | `60` (seconds) |
+
+### Usage Examples
+
+**Start with custom GDB path:**
+```bash
+.venv/bin/python -m src.mcp_server.server stdio \
+  --tool-option debugger.gdb_path=/opt/homebrew/bin/gdb-14
+```
+
+**Start with custom LSP servers:**
+```bash
+.venv/bin/python -m src.mcp_server.server stdio \
+  --tool-option lsp.clangd_path=/usr/local/bin/clangd \
+  --tool-option lsp.pyright_path=/usr/bin/pyright
+```
+
+**Start with multiple options:**
+```bash
+.venv/bin/python -m src.mcp_server.server stdio \
+  --tool-option debugger.gdb_path=/opt/homebrew/bin/gdb-14 \
+  --tool-option lsp.clangd_path=/usr/local/bin/clangd \
+  --tool-option shell.default_timeout=120
+```
+
+**Start HTTP mode with options:**
+```bash
+.venv/bin/python -m src.mcp_server.server http \
+  --port 8080 \
+  --tool-option debugger.gdb_path=/opt/homebrew/bin/gdb-14
+```
+
+### How Tool Modules Read Configuration
+
+Tool modules inherit from `ToolModule` base class which provides:
+
+- `set_config(config)`: Called automatically when module is loaded
+- `get_option(key, default)`: Get configuration option for the module
+
+Example (from `DebuggerModule`):
+```python
+class DebuggerModule(ToolModule):
+    def _check_and_install_gdb(self) -> None:
+        # Check if a custom GDB path is configured
+        configured_gdb_path = self.get_option("gdb_path")
+        if configured_gdb_path:
+            if os.path.exists(configured_gdb_path):
+                DebuggerModule._gdb_available = True
+                DebuggerModule._gdb_path = configured_gdb_path
+                logger.info(f"Using configured GDB path: {configured_gdb_path}")
+                return
+```
+
+### Configuration Priority
+
+1. **Command line `--tool-option`**: Highest priority
+2. **Hard-coded defaults**: Lowest priority (used when no config provided)
+
+### Testing Tool Options
+
+```bash
+# Run tool options tests
+pytest tests/test_tool_options.py -v
+```
