@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "semantic-search": {
+      "command": "python",
+      "args": ["-m", "src.semantic_search.server", "stdio"],
+      "cwd": "/Users/lgen/Users/lgen/AutoAgent",
+      "env": {
+        "ANTHROPIC_API_KEY": "your-api-key-here",
+        "MCP_PROJECT_ROOT": "/path/to/your/project"
+      }
+    }
+  }
+}

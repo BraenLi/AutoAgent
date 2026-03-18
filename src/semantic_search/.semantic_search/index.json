@@ -1,0 +1,5385 @@
+{
+  "index": {
+    "validate": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "get": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "list": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "use": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "detect": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "build": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "main": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "分析此代码文件，提取中文语义信息用于代码检索。": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "load": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "tool": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "search": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "register": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "split": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "save": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "server": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "mcp": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "run": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "metadata": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "initialize": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "infer": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "semantic": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      },
+      {
+        "file": "src/semantic_search/__init__.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": []
+      }
+    ],
+    "create": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "calculate": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "remove": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "extract": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "set": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "*?)": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      }
+    ],
+    "init": [
+      {
+        "file": "src/semantic_search/__init__.py",
+        "role": null,
+        "module": "semantic_search",
+        "entities": []
+      }
+    ]
+  },
+  "concepts": {},
+  "architecture": {},
+  "modules": {
+    "semantic_search": [
+      {
+        "file": "src/semantic_search/server.py",
+        "role": null,
+        "entities": [
+          {
+            "type": "class",
+            "name": "ToolError",
+            "file": "src/semantic_search/server.py",
+            "line": 27,
+            "end_line": 29
+          },
+          {
+            "type": "function",
+            "name": "json_schema",
+            "file": "src/semantic_search/server.py",
+            "line": 32,
+            "end_line": 49
+          },
+          {
+            "type": "function",
+            "name": "create_tool",
+            "file": "src/semantic_search/server.py",
+            "line": 52,
+            "end_line": 59
+          },
+          {
+            "type": "class",
+            "name": "IndexMetadata",
+            "file": "src/semantic_search/server.py",
+            "line": 72,
+            "end_line": 82
+          },
+          {
+            "type": "class",
+            "name": "SemanticIndexModule",
+            "file": "src/semantic_search/server.py",
+            "line": 85,
+            "end_line": 718
+          },
+          {
+            "type": "class",
+            "name": "SemanticSearchServer",
+            "file": "src/semantic_search/server.py",
+            "line": 723,
+            "end_line": 872
+          },
+          {
+            "type": "function",
+            "name": "main",
+            "file": "src/semantic_search/server.py",
+            "line": 877,
+            "end_line": 913
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 88,
+            "end_line": 100
+          },
+          {
+            "type": "function",
+            "name": "set_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 102,
+            "end_line": 104
+          },
+          {
+            "type": "function",
+            "name": "_get_project_root",
+            "file": "src/semantic_search/server.py",
+            "line": 106,
+            "end_line": 110
+          },
+          {
+            "type": "function",
+            "name": "_validate_path",
+            "file": "src/semantic_search/server.py",
+            "line": 112,
+            "end_line": 127
+          },
+          {
+            "type": "function",
+            "name": "_detect_language",
+            "file": "src/semantic_search/server.py",
+            "line": 129,
+            "end_line": 150
+          },
+          {
+            "type": "function",
+            "name": "_split_camel_case",
+            "file": "src/semantic_search/server.py",
+            "line": 152,
+            "end_line": 155
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords_from_name",
+            "file": "src/semantic_search/server.py",
+            "line": 157,
+            "end_line": 164
+          },
+          {
+            "type": "function",
+            "name": "_init_llm_client",
+            "file": "src/semantic_search/server.py",
+            "line": 166,
+            "end_line": 181
+          },
+          {
+            "type": "function",
+            "name": "_infer_architectural_role",
+            "file": "src/semantic_search/server.py",
+            "line": 238,
+            "end_line": 259
+          },
+          {
+            "type": "function",
+            "name": "_infer_module",
+            "file": "src/semantic_search/server.py",
+            "line": 261,
+            "end_line": 273
+          },
+          {
+            "type": "function",
+            "name": "_extract_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 275,
+            "end_line": 289
+          },
+          {
+            "type": "function",
+            "name": "_extract_code_entities",
+            "file": "src/semantic_search/server.py",
+            "line": 291,
+            "end_line": 318
+          },
+          {
+            "type": "function",
+            "name": "_get_files_to_index",
+            "file": "src/semantic_search/server.py",
+            "line": 320,
+            "end_line": 352
+          },
+          {
+            "type": "function",
+            "name": "_get_index_path",
+            "file": "src/semantic_search/server.py",
+            "line": 462,
+            "end_line": 471
+          },
+          {
+            "type": "function",
+            "name": "_deduplicate_results",
+            "file": "src/semantic_search/server.py",
+            "line": 509,
+            "end_line": 518
+          },
+          {
+            "type": "function",
+            "name": "_get_matched_keywords",
+            "file": "src/semantic_search/server.py",
+            "line": 520,
+            "end_line": 530
+          },
+          {
+            "type": "function",
+            "name": "_relevance_score",
+            "file": "src/semantic_search/server.py",
+            "line": 532,
+            "end_line": 543
+          },
+          {
+            "type": "function",
+            "name": "__init__",
+            "file": "src/semantic_search/server.py",
+            "line": 726,
+            "end_line": 730
+          },
+          {
+            "type": "function",
+            "name": "register_tools",
+            "file": "src/semantic_search/server.py",
+            "line": 732,
+            "end_line": 792
+          }
+        ]
+      },
+      {
+        "file": "src/semantic_search/__init__.py",
+        "role": null,
+        "entities": []
+      }
+    ]
+  },
+  "metadata": {
+    "version": "1.0",
+    "created_at": "",
+    "updated_at": "2026-03-19T02:02:42.064072",
+    "indexed_files": 2,
+    "total_entities": 26,
+    "total_keywords": 28,
+    "llm_enhanced": false,
+    "llm_calls": 0,
+    "llm_zh_keywords_files": 0
+  }
+}
